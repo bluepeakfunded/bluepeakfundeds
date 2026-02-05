@@ -846,7 +846,26 @@
         onclick="window.location.href='https://yourwebsite.com/3000';">
   Buy Now <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
 
-</button>
+</button> <button id="rzp-button-2000" class="btn-solid" style="padding:7px 14px;font-size:11px;">Buy Now</button>
+
+<script>
+var options2000 = {
+    "key": "YOUR_RAZORPAY_KEY", // apna key daalo
+    "amount": 19 * 100, // Amount in paise
+    "currency": "USD", // ya INR
+    "name": "Blue Peak Funded",
+    "description": "$2,000 Account Challenge",
+    "handler": function (response){
+        alert("Payment successful! Payment ID: " + response.razorpay_payment_id);
+    }
+};
+var rzp2000 = new Razorpay(options2000);
+document.getElementById('rzp-button-2000').onclick = function(e){
+    rzp2000.open();
+    e.preventDefault();
+}
+</script>
+
         <p class="challenge-meta">Step up your risk management.</p>
         <ul class="challenge-rules">
           <li><span>Profit Target</span><span>8%</span></li>
