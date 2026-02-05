@@ -1,171 +1,242 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Blue Peak Funded | Global Trading Evaluation Platform</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blue Peak Funded | Global Crypto & Forex Prop Firm</title>
+  <meta name="description" content="Blue Peak Funded offers global Crypto & Forex funded accounts. Trade with our capital, keep up to 90% profits." />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: radial-gradient(circle at top, #0f172a, #020617);
+      color: #e5e7eb;
+      perspective: 1200px;
+    }
+    header {
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(2,6,23,0.8);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+      color: #38bdf8;
+      letter-spacing: 1px;
+    }
+    nav a {
+      color: #e5e7eb;
+      margin-left: 20px;
+      text-decoration: none;
+      font-size: 14px;
+      position: relative;
+    }
+    nav a::after{
+      content:'';
+      position:absolute;
+      left:0;bottom:-4px;
+      width:0;height:2px;
+      background:#38bdf8;
+      transition:0.3s;
+    }
+    nav a:hover::after{width:100%;}
 
-<style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}
-body{background:#0b0f19;color:#fff;line-height:1.6}
-a{text-decoration:none;color:#00e0ff}
-header{background:#060913;padding:20px 6%;display:flex;justify-content:space-between;align-items:center}
-header h1{color:#00e0ff;font-size:24px}
-nav a{margin-left:20px;color:#ccc}
-.hero{padding:80px 6%;text-align:center;background:linear-gradient(180deg,#0b0f19,#060913)}
-.hero h2{font-size:42px;margin-bottom:15px}
-.hero p{max-width:800px;margin:auto;color:#bbb}
-.notice{background:#00e0ff;color:#000;padding:10px;font-weight:600}
-.section{padding:70px 6%}
-.section h3{text-align:center;font-size:32px;margin-bottom:40px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
-.card{background:#11162a;padding:30px;border-radius:12px;border:1px solid #1e2747}
-.card h4{margin-bottom:10px}
-.card ul{list-style:none;color:#ccc;font-size:14px}
-.card ul li{margin:6px 0}
-.price{font-size:22px;color:#00e0ff;margin:15px 0}
-.btn{display:inline-block;padding:12px 22px;border-radius:6px;background:#00e0ff;color:#000;font-weight:600}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:25px;text-align:center}
-.stat{background:#11162a;padding:25px;border-radius:12px}
-.footer{background:#060913;padding:50px 6%;font-size:14px;color:#aaa}
-.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px}
-small{color:#777;font-size:12px}
-</style>
+    .hero {
+      padding: 100px 40px;
+      text-align: center;
+      background: linear-gradient(135deg, #020617, #0f172a);
+    }
+    .hero h2 {
+      font-size: 46px;
+      margin-bottom: 20px;
+      background: linear-gradient(90deg,#38bdf8,#22c55e);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    }
+    .hero p {
+      font-size: 18px;
+      color: #cbd5f5;
+      max-width: 720px;
+      margin: auto;
+    }
+    .hero button {
+      margin-top: 35px;
+      padding: 16px 36px;
+      font-size: 16px;
+      border: none;
+      border-radius: 30px;
+      background: linear-gradient(90deg,#38bdf8,#22c55e);
+      color: #020617;
+      cursor: pointer;
+      box-shadow: 0 15px 40px rgba(56,189,248,0.4);
+      transition: transform .3s, box-shadow .3s;
+    }
+    .hero button:hover{
+      transform: translateY(-4px) scale(1.03);
+      box-shadow: 0 25px 60px rgba(34,197,94,0.45);
+    }
+
+    .section {
+      padding: 80px 40px;
+      max-width: 1150px;
+      margin: auto;
+    }
+    .section h3 {
+      text-align: center;
+      font-size: 34px;
+      margin-bottom: 50px;
+      color:#f8fafc;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 28px;
+    }
+    .card {
+      background: linear-gradient(145deg,#020617,#0f172a);
+      padding: 28px;
+      border-radius: 18px;
+      border:1px solid rgba(255,255,255,0.06);
+      box-shadow: 0 25px 60px rgba(0,0,0,0.6);
+      transform-style: preserve-3d;
+      transition: transform .4s, box-shadow .4s;
+    }
+    .card:hover{
+      transform: rotateX(6deg) rotateY(-6deg) translateY(-8px);
+      box-shadow: 0 45px 90px rgba(56,189,248,0.25);
+    }
+    .card h4 { color: #38bdf8; margin-top:0; }
+
+    footer {
+      background: #020617;
+      padding: 40px 20px;
+      text-align: center;
+      font-size: 13px;
+      color: #94a3b8;
+      border-top:1px solid rgba(255,255,255,0.05);
+    }
+  </style>
 </head>
-
 <body>
 
-<div class="notice">
-Haven't purchased yet? Use code <b>HELLO</b> & Get <b>20% OFF</b> on your first purchase!
-</div>
-
 <header>
-<h1>Blue Peak Funded</h1>
-<nav>
-<a href="#">Home</a>
-<a href="#terms">Terms</a>
-<a href="#faq">FAQ</a>
-</nav>
+  <h1>Blue Peak Funded</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#challenges">Challenges</a>
+    <a href="#rules">Rules</a>
+    <a href="#payments">Payments</a>
+    <a href="#faq">FAQ</a>
+  </nav>
 </header>
 
 <section class="hero">
-<h2>Buckle Up, Your Trading Journey Starts Here</h2>
-<p>
-We evaluate traders through objective-based challenges designed for beginners to professionals.
-Trusted by traders worldwide in a fully simulated trading environment.
-</p>
+  <h2>Trade Crypto & Forex With Our Capital</h2>
+  <p>Pass our evaluation and get funded to trade Crypto & Forex globally. Keep up to <b>90% of profits</b> with simple rules and fast payouts.</p>
+  <button>Start Your Challenge</button>
 </section>
 
-<section class="section">
-<h3>Choose Your Challenge</h3>
-<div class="cards">
-
-<div class="card">
-<h4>$1,000 Account</h4>
-<div class="price">FREE</div>
-<ul>
-<li>Profit Target: 5%</li>
-<li>Max Loss: 10%</li>
-<li>Daily Loss: 5%</li>
-<li>Leverage: 1:100</li>
-</ul>
-<a class="btn" href="#">Start Free</a>
-</div>
-
-<div class="card">
-<h4>$2,000 Account</h4>
-<div class="price">$19</div>
-<ul>
-<li>Profit Target: 8%</li>
-<li>Max Loss: 10%</li>
-<li>Daily Loss: 5%</li>
-<li>Leverage: 1:100</li>
-</ul>
-<a class="btn" href="#">Buy Now</a>
-</div>
-
-<div class="card">
-<h4>$3,000 Account</h4>
-<div class="price">$29</div>
-<ul>
-<li>Profit Target: 8%</li>
-<li>Max Loss: 10%</li>
-<li>Daily Loss: 5%</li>
-<li>Leverage: 1:100</li>
-</ul>
-<a class="btn" href="#">Buy Now</a>
-</div>
-
-<div class="card">
-<h4>$5,000 Account</h4>
-<div class="price">$49</div>
-<ul>
-<li>Profit Target: 8%</li>
-<li>Max Loss: 10%</li>
-<li>Daily Loss: 5%</li>
-<li>Leverage: 1:100</li>
-</ul>
-<a class="btn" href="#">Buy Now</a>
-</div>
-
-<div class="card">
-<h4>$10,000 Account</h4>
-<div class="price">$99</div>
-<ul>
-<li>Profit Target: 8%</li>
-<li>Max Loss: 10%</li>
-<li>Daily Loss: 5%</li>
-<li>Leverage: 1:100</li>
-</ul>
-<a class="btn" href="#">Buy Now</a>
-</div>
-
-<div class="card">
-<h4>$100,000 Account</h4>
-<div class="price">$999</div>
-<ul>
-<li>Profit Target: 8%</li>
-<li>Max Loss: 10%</li>
-<li>Daily Loss: 5%</li>
-<li>Leverage: 1:100</li>
-</ul>
-<a class="btn" href="#">Buy Now</a>
-</div>
-
-</div>
+<section id="challenges" class="section">
+  <h3>Funded Account Challenges</h3>
+  <div class="cards">
+    <div class="card">
+      <h4>$10,000 Account</h4>
+      <p>Profit Target: 8%</p>
+      <p>Daily Drawdown: 5%</p>
+      <p>Max Drawdown: 10%</p>
+      <p>Markets: Crypto & Forex</p>
+      <p><b>Fee: $99</b></p>
+    </div>
+    <div class="card">
+      <h4>$50,000 Account</h4>
+      <p>Profit Target: 8%</p>
+      <p>Daily Drawdown: 5%</p>
+      <p>Max Drawdown: 10%</p>
+      <p>Markets: Crypto & Forex</p>
+      <p><b>Fee: $299</b></p>
+    </div>
+    <div class="card">
+      <h4>$100,000 Account</h4>
+      <p>Profit Target: 8%</p>
+      <p>Daily Drawdown: 5%</p>
+      <p>Max Drawdown: 10%</p>
+      <p>Markets: Crypto & Forex</p>
+      <p><b>Fee: $499</b></p>
+    </div>
+  </div>
 </section>
 
-<section class="section">
-<h3>Why Traders Choose Blue Peak Funded</h3>
-<div class="stats">
-<div class="stat"><h4>195+</h4><p>Countries Supported</p></div>
-<div class="stat"><h4>24/7</h4><p>Customer Support</p></div>
-<div class="stat"><h4>Demo</h4><p>Simulated Trading</p></div>
-<div class="stat"><h4>Global</h4><p>Forex & Crypto</p></div>
-</div>
+<section id="rules" class="section rules">
+  <h3>Trading Rules</h3>
+  <div class="cards">
+    <div class="card">
+      <h4>General Rules</h4>
+      <ul>
+        <li>Minimum 4 trading days required</li>
+        <li>No martingale or account manipulation</li>
+        <li>EA allowed (no high-frequency bots)</li>
+        <li>News trading allowed</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>Risk Management</h4>
+      <ul>
+        <li>Max Daily Loss: 5%</li>
+        <li>Max Overall Loss: 10%</li>
+        <li>Risk calculated on equity</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>Profit Split</h4>
+      <ul>
+        <li>Up to 90% trader profit share</li>
+        <li>Bi-weekly withdrawals</li>
+        <li>Scaling plans available</li>
+      </ul>
+    </div>
+  </div>
 </section>
 
-<section class="footer" id="terms">
-<div class="footer-grid">
-<div>
-<h4>Company</h4>
-<p>About Us<br>Affiliate Program<br>Contact</p>
-</div>
-<div>
-<h4>Legal</h4>
-<p>Terms & Conditions<br>Privacy Policy<br>Risk Disclosure</p>
-</div>
-<div>
-<h4>Disclaimer</h4>
-<small>
-All accounts are demo accounts operating in a simulated trading environment.
-Blue Peak Funded does not provide investment advice or brokerage services.
-Fees are service fees for evaluation programs only and are non-refundable.
-</small>
-</div>
-</div>
+<section id="payments" class="section">
+  <h3>Payments & Withdrawals</h3>
+  <div class="cards">
+    <div class="card">
+      <h4>Challenge Payments</h4>
+      <p>✔ Razorpay (Cards, UPI)</p>
+      <p>✔ Crypto (USDT)</p>
+    </div>
+    <div class="card">
+      <h4>Profit Withdrawals</h4>
+      <p>✔ USDT (TRC20 / ERC20)</p>
+      <p>✔ Bank Transfer (selected countries)</p>
+    </div>
+    <div class="card">
+      <h4>Payout Cycle</h4>
+      <p>✔ First payout after 14 days</p>
+      <p>✔ Fast & transparent processing</p>
+    </div>
+  </div>
 </section>
+
+<section id="faq" class="section">
+  <h3>Why Blue Peak Funded?</h3>
+  <div class="cards">
+    <div class="card"><p>✔ Global Crypto & Forex Prop Firm</p></div>
+    <div class="card"><p>✔ Simple & Transparent Rules</p></div>
+    <div class="card"><p>✔ Professional Trader Support</p></div>
+    <div class="card"><p>✔ Built for Serious Traders</p></div>
+  </div>
+</section>
+
+<footer>
+  <p><b>Risk Disclaimer:</b> Blue Peak Funded provides simulated trading evaluation programs only. We are not a broker and do not accept investments. Trading involves significant risk.</p>
+  <p>© 2026 Blue Peak Funded. All rights reserved.</p>
+</footer>
 
 </body>
 </html>
