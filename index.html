@@ -1,33 +1,117 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Blue Peak Funded | Global Crypto & Forex Prop Firm</title>
-  <meta name="description" content="Blue Peak Funded offers global Crypto & Forex funded accounts. Trade with our capital, keep up to 90% profits." />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blue Peak Funded | Pro Traders</title>
+  <meta name="description" content="Trade with our capital. Funded accounts up to $100,000 with professional challenges.">
   <style>
-    body {margin:0;font-family:'Segoe UI',Arial,sans-serif;background:radial-gradient(circle at top,#0f172a,#020617);color:#e5e7eb;perspective:1400px;}
-    header{padding:20px 40px;display:flex;justify-content:space-between;align-items:center;background:rgba(2,6,23,0.85);backdrop-filter:blur(12px)}
-    header h1{margin:0;font-size:24px;color:#38bdf8}
-    nav a{color:#e5e7eb;margin-left:20px;text-decoration:none}
+    /* Body and background */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: radial-gradient(circle at top, #020617, #0f172a);
+      color: #e5e7eb;
+      perspective: 1400px;
+      overflow-x: hidden;
+    }
 
-    .hero{padding:120px 40px;text-align:center}
-    .logo-3d{font-size:60px;font-weight:800;letter-spacing:3px;margin-bottom:25px;color:#38bdf8;text-shadow:0 20px 40px rgba(56,189,248,.6);animation:float3d 4s ease-in-out infinite;transform-style:preserve-3d}
-    @keyframes float3d{0%{transform:rotateX(0) rotateY(0) translateY(0)}50%{transform:rotateX(12deg) rotateY(-12deg) translateY(-15px)}100%{transform:rotateX(0) rotateY(0) translateY(0)}}
-    .hero h2{font-size:42px;margin-bottom:20px;background:linear-gradient(90deg,#38bdf8,#22c55e);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-    .hero p{font-size:18px;color:#cbd5f5;max-width:700px;margin:auto}
-    .hero button{margin-top:35px;padding:16px 36px;font-size:16px;border:none;border-radius:30px;background:linear-gradient(90deg,#38bdf8,#22c55e);color:#020617;cursor:pointer;box-shadow:0 20px 50px rgba(56,189,248,.4)}
+    /* Header */
+    header {
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(2,6,23,0.85);
+      backdrop-filter: blur(12px);
+    }
+    header h1 { font-size: 24px; color: #38bdf8; letter-spacing: 1px; }
+    nav a { color: #e5e7eb; margin-left: 20px; text-decoration: none; position: relative; }
+    nav a::after { content: ''; position: absolute; left:0; bottom:-4px; width:0; height:2px; background:#38bdf8; transition:0.3s; }
+    nav a:hover::after { width:100%; }
 
-    .section{padding:90px 40px;max-width:1200px;margin:auto}
-    .section h3{text-align:center;font-size:34px;margin-bottom:50px}
+    /* Hero Section */
+    .hero {
+      padding: 120px 40px;
+      text-align: center;
+      position: relative;
+    }
+    .logo-3d {
+      font-size: 60px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      margin-bottom: 25px;
+      color: #38bdf8;
+      text-shadow: 0 20px 40px rgba(56,189,248,.6);
+      animation: float3d 4s ease-in-out infinite;
+      transform-style: preserve-3d;
+    }
+    @keyframes float3d {
+      0% { transform: rotateX(0) rotateY(0) translateY(0); }
+      50% { transform: rotateX(12deg) rotateY(-12deg) translateY(-15px); }
+      100% { transform: rotateX(0) rotateY(0) translateY(0); }
+    }
+    .hero h2 {
+      font-size: 42px;
+      margin-bottom: 20px;
+      background: linear-gradient(90deg,#38bdf8,#22c55e);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero p { font-size: 18px; color: #cbd5f5; max-width: 720px; margin: auto; }
+    .hero button {
+      margin-top: 35px;
+      padding: 16px 36px;
+      font-size: 16px;
+      border: none;
+      border-radius: 30px;
+      background: linear-gradient(90deg,#38bdf8,#22c55e,#0ef);
+      color: #020617;
+      cursor: pointer;
+      box-shadow: 0 20px 50px rgba(56,189,248,.4);
+      transition: transform .3s, box-shadow .3s;
+    }
+    .hero button:hover {
+      transform: translateY(-4px) scale(1.05);
+      box-shadow: 0 25px 70px rgba(34,197,94,.45);
+    }
 
-    .trader-slider{overflow:hidden;perspective:1200px}
-    .trader-track{display:flex;gap:25px;animation:slide3d 18s linear infinite;transform-style:preserve-3d}
-    @keyframes slide3d{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
-    .trader-card{min-width:220px;padding:30px;text-align:center;background:linear-gradient(145deg,#020617,#0f172a);border-radius:18px;border:1px solid rgba(255,255,255,.06);box-shadow:0 30px 70px rgba(0,0,0,.7);font-weight:600;transform:rotateY(12deg)}
-    .trader-card small{display:block;margin-top:6px;color:#94a3b8}
+    /* Challenge Cards */
+    .section { padding: 90px 40px; max-width: 1200px; margin: auto; }
+    .section h3 { text-align: center; font-size: 34px; margin-bottom: 50px; color:#f8fafc; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap: 28px; }
+    .card {
+      background: linear-gradient(145deg,#11162a,#1a2033);
+      padding: 28px;
+      border-radius: 18px;
+      border:1px solid rgba(255,255,255,0.06);
+      box-shadow: 0 25px 60px rgba(0,0,0,0.6);
+      transform-style: preserve-3d;
+      transition: transform .4s, box-shadow .4s;
+    }
+    .card:hover {
+      transform: rotateX(6deg) rotateY(-6deg) translateY(-8px);
+      box-shadow: 0 45px 90px rgba(56,189,248,0.25);
+    }
+    .card h4 { color: #38bdf8; margin-top:0; }
+    .card p { margin: 8px 0; }
 
-    footer{background:#020617;padding:40px 20px;text-align:center;font-size:13px;color:#94a3b8}
+    /* Top Traders */
+    .trader-slider { overflow:hidden; perspective:1200px; margin-top:60px; }
+    .trader-track { display:flex; gap:25px; animation:slide3d 20s linear infinite; transform-style:preserve-3d; }
+    @keyframes slide3d { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    .trader-card { min-width:220px; padding:30px; text-align:center;
+      background: linear-gradient(145deg,#11162a,#1a2033);
+      border-radius:18px; border:1px solid rgba(255,255,255,.06);
+      box-shadow:0 30px 70px rgba(0,0,0,.7);
+      font-weight:600;
+      transform: rotateY(12deg);
+    }
+    .trader-card img { width:100px; height:100px; border-radius:50%; margin-bottom:10px; object-fit:cover; }
+    .trader-card small { display:block; margin-top:6px; color:#94a3b8; }
+
+    /* Footer */
+    footer { background:#020617; padding:40px 20px; text-align:center; font-size:13px; color:#94a3b8; }
   </style>
 </head>
 <body>
@@ -36,10 +120,9 @@
   <h1>Blue Peak Funded</h1>
   <nav>
     <a href="#">Home</a>
-    <a href="#challenges">Challenges</a>
-    <a href="#rules">Rules</a>
-    <a href="#payments">Payments</a>
-    <a href="#faq">FAQ</a>
+    <a href="#">Challenges</a>
+    <a href="#">FAQ</a>
+    <a href="#">Login</a>
   </nav>
 </header>
 
@@ -51,114 +134,56 @@
 </section>
 
 <section class="section">
-  <h3>Top Traders Worldwide</h3>
-  <div class="trader-slider">
-    <div class="trader-track">
-      <div class="trader-card">Trader Alex<br><small>Forex</small></div>
-      <div class="trader-card">Trader Emma<br><small>Crypto</small></div>
-      <div class="trader-card">Trader John<br><small>Indices</small></div>
-      <div class="trader-card">Trader Leo<br><small>Gold</small></div>
-      <div class="trader-card">Trader Sofia<br><small>Crypto</small></div>
-      <div class="trader-card">Trader Alex<br><small>Forex</small></div>
-      <div class="trader-card">Trader Emma<br><small>Crypto</small></div>
-    </div>
-  </div>
-</section>
-
-<section id="challenges" class="section">
-  <h3>Funded Account Challenges</h3>
+  <h3>Our Challenges</h3>
   <div class="cards">
     <div class="card">
-      <h4>$10,000 Account</h4>
-      <p>Profit Target: 8%</p>
-      <p>Daily Drawdown: 5%</p>
-      <p>Max Drawdown: 10%</p>
-      <p>Markets: Crypto & Forex</p>
-      <p><b>Fee: $99</b></p>
+      <h4>$1,000 Account</h4>
+      <p>FREE</p>
+      <button>Buy Now</button>
     </div>
     <div class="card">
-      <h4>$50,000 Account</h4>
-      <p>Profit Target: 8%</p>
-      <p>Daily Drawdown: 5%</p>
-      <p>Max Drawdown: 10%</p>
-      <p>Markets: Crypto & Forex</p>
-      <p><b>Fee: $299</b></p>
+      <h4>$2,000 Account</h4>
+      <p>$19</p>
+      <button>Buy Now</button>
+    </div>
+    <div class="card">
+      <h4>$3,000 Account</h4>
+      <p>$29</p>
+      <button>Buy Now</button>
+    </div>
+    <div class="card">
+      <h4>$5,000 Account</h4>
+      <p>$49</p>
+      <button>Buy Now</button>
+    </div>
+    <div class="card">
+      <h4>$10,000 Account</h4>
+      <p>$99</p>
+      <button>Buy Now</button>
     </div>
     <div class="card">
       <h4>$100,000 Account</h4>
-      <p>Profit Target: 8%</p>
-      <p>Daily Drawdown: 5%</p>
-      <p>Max Drawdown: 10%</p>
-      <p>Markets: Crypto & Forex</p>
-      <p><b>Fee: $499</b></p>
+      <p>$999</p>
+      <button>Buy Now</button>
     </div>
   </div>
 </section>
 
-<section id="rules" class="section rules">
-  <h3>Trading Rules</h3>
-  <div class="cards">
-    <div class="card">
-      <h4>General Rules</h4>
-      <ul>
-        <li>Minimum 4 trading days required</li>
-        <li>No martingale or account manipulation</li>
-        <li>EA allowed (no high-frequency bots)</li>
-        <li>News trading allowed</li>
-      </ul>
+<section class="section">
+  <h3>Top Traders Worldwide</h3>
+  <div class="trader-slider">
+    <div class="trader-track">
+      <div class="trader-card"><img src="trader1.jpg" alt="Trader Alex"><br>Trader Alex<small>Forex</small></div>
+      <div class="trader-card"><img src="trader2.jpg" alt="Trader Emma"><br>Trader Emma<small>Crypto</small></div>
+      <div class="trader-card"><img src="trader3.jpg" alt="Trader John"><br>Trader John<small>Indices</small></div>
+      <div class="trader-card"><img src="trader4.jpg" alt="Trader Leo"><br>Trader Leo<small>Gold</small></div>
+      <div class="trader-card"><img src="trader5.jpg" alt="Trader Sofia"><br>Trader Sofia<small>Crypto</small></div>
     </div>
-    <div class="card">
-      <h4>Risk Management</h4>
-      <ul>
-        <li>Max Daily Loss: 5%</li>
-        <li>Max Overall Loss: 10%</li>
-        <li>Risk calculated on equity</li>
-      </ul>
-    </div>
-    <div class="card">
-      <h4>Profit Split</h4>
-      <ul>
-        <li>Up to 90% trader profit share</li>
-        <li>Bi-weekly withdrawals</li>
-        <li>Scaling plans available</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="payments" class="section">
-  <h3>Payments & Withdrawals</h3>
-  <div class="cards">
-    <div class="card">
-      <h4>Challenge Payments</h4>
-      <p>✔ Razorpay (Cards, UPI)</p>
-      <p>✔ Crypto (USDT)</p>
-    </div>
-    <div class="card">
-      <h4>Profit Withdrawals</h4>
-      <p>✔ USDT (TRC20 / ERC20)</p>
-      <p>✔ Bank Transfer (selected countries)</p>
-    </div>
-    <div class="card">
-      <h4>Payout Cycle</h4>
-      <p>✔ First payout after 14 days</p>
-      <p>✔ Fast & transparent processing</p>
-    </div>
-  </div>
-</section>
-
-<section id="faq" class="section">
-  <h3>Why Blue Peak Funded?</h3>
-  <div class="cards">
-    <div class="card"><p>✔ Global Crypto & Forex Prop Firm</p></div>
-    <div class="card"><p>✔ Simple & Transparent Rules</p></div>
-    <div class="card"><p>✔ Professional Trader Support</p></div>
-    <div class="card"><p>✔ Built for Serious Traders</p></div>
   </div>
 </section>
 
 <footer>
-  <p><b>Risk Disclaimer:</b> Blue Peak Funded provides simulated trading evaluation programs only. We are not a broker and do not accept investments. Trading involves significant risk.</p>
+  <p>Risk Disclaimer: Trading involves risk. This is a simulated evaluation program.</p>
   <p>© 2026 Blue Peak Funded. All rights reserved.</p>
 </footer>
 
